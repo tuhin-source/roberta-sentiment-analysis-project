@@ -1,0 +1,22 @@
+# Ignore model weights
+*.bin
+*.pt
+*.safetensors
+*.ckpt
+
+# HuggingFace cache
+cache/
+transformers_cache/
+hf_cache/
+
+# Data not needed
+*.zip
+*.log
+
+# Python
+__pycache__/
+*.pyc
+.env
+
+# Windows
+Thumbs.db
